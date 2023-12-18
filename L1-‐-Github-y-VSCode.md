@@ -10,4 +10,7 @@ Github es una plataforma que permite subir los repositorios a la red, compartirl
 
 Es una de las plataformas de desarrollo de código más usadas actualmente. Tiene un sistema de extensiones, las cuales cada programador se puede instalar las que necesite.
 
-Para el caso de Github, Visual Studio tiene integrado un sistema el cual permite conectar la cuenta de Github. Esto permite poder hacer commits de una manera muy intituiva, sin tener que utilizar la terminal.
+Para el caso de Github, Visual Studio tiene integrado un sistema el cual permite conectar la cuenta de Github. Esto permite poder hacer commits de una manera muy intituiva y visual, sin tener que utilizar la terminal, que suele ser menos intuitivo.
+
+
+En mi caso, investigué y había una extensión llamada GITLENS. Esta extensión, lo malo es que es de pago. Permite una inspección de los commits y el flujo de trabajo del repo de una manera visual, con un esquema de ramas y burbujas. Muy interesante, pero al ser de pago pierde las papeletas para ser usado
